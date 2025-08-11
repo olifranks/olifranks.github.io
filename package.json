@@ -1,0 +1,44 @@
+{
+  "name": "oli-franks-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio website for Michael Tran - Senior Game Developer with 10 years of experience in Unity, C#, C/C++, blockchain, and AI technology.",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000 -o",
+    "dev": "npx live-server --port=8000 --open=/",
+    "build": "echo 'Portfolio is ready to deploy!'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "portfolio",
+    "game-developer",
+    "unity",
+    "csharp",
+    "cpp",
+    "blockchain",
+    "ai",
+    "web-development",
+    "responsive-design"
+  ],
+  "author": "Michael Tran",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/olifranks/oli-franks-portfolio.git"
+  },
+  "homepage": "https://olifranks.github.io/oli-franks-portfolio",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
+
